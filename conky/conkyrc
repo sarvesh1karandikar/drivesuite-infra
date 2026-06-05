@@ -1,0 +1,52 @@
+conky.config = {
+    alignment = 'top_right',
+    gap_x = 30,
+    gap_y = 30,
+    minimum_width = 480,
+    maximum_width = 480,
+    own_window = true,
+    own_window_type = 'desktop',
+    own_window_transparent = false,
+    own_window_colour = '1e1e2e',
+    own_window_argb_visual = true,
+    own_window_argb_value = 230,
+    double_buffer = true,
+    font = 'Ubuntu Mono:size=11',
+    default_color = 'cdd6f4',
+    color1 = 'a6e3a1',
+    color2 = 'f9e2af',
+    color3 = '89b4fa',
+    color4 = 'cba6f7',
+    color5 = 'f38ba8',
+    update_interval = 5,
+    use_xft = true,
+};
+
+conky.text = [[
+${font Ubuntu:bold:size=17}${color3}▌ DriveSuite${font}${color}
+${font Ubuntu:size=11}${color2}12 services running${font}${color}
+${stippled_hr 2}
+
+${font Ubuntu:bold:size=13}${color4}Containers${font}${color}
+${stippled_hr 1}
+${font Ubuntu Mono:size=11}${execpi 10 bash ~/.conky/docker-status.sh}${font}
+
+${font Ubuntu:bold:size=13}${color3}System${font}${color}
+${stippled_hr 1}
+${font Ubuntu:size=11}CPU  ${cpu}%${alignr}${cpubar 8,140}${font}
+${font Ubuntu:size=11}RAM  ${memperc}%${alignr}${membar 8,140}${font}
+${font Ubuntu:size=11}Disk ${fs_used_perc /}%${alignr}${fs_bar 8,140 /}
+
+${font Ubuntu:bold:size=13}${color4}Network${font}${color}
+${stippled_hr 1}
+${font Ubuntu:size=11}WiFi      ↑ ${upspeed wlp0s20f3}${alignr}↓ ${downspeed wlp0s20f3}${font}
+${font Ubuntu:size=11}Tailscale ${addr tailscale0}${font}
+
+${font Ubuntu:bold:size=13}${color3}Links${font}${color}
+${stippled_hr 1}
+${font Ubuntu:size=11}Bot        t.me/Drive_Suite_Bot${font}
+${font Ubuntu:size=11}Jellyfin   jellyfin.sarveshk.dev${font}
+${font Ubuntu:size=11}Files      files.sarveshk.dev/downloads${font}
+${font Ubuntu:size=11}Books      jellyfin.sarveshk.dev:8083${font}
+${font Ubuntu:size=11}Dashboard  jellyfin.sarveshk.dev:8084${font}
+]]

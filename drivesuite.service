@@ -1,0 +1,17 @@
+[Unit]
+Description=DriveSuite Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sarvesh-karandikar
+WorkingDirectory=/home/sarvesh-karandikar/Development/DriveSuite/bridge
+ExecStart=/usr/bin/node /home/sarvesh-karandikar/Development/DriveSuite/bridge/server.js
+Restart=on-failure
+RestartSec=5
+StandardOutput=append:/home/sarvesh-karandikar/Development/DriveSuite/logs/bridge.log
+StandardError=append:/home/sarvesh-karandikar/Development/DriveSuite/logs/bridge-error.log
+
+[Install]
+WantedBy=multi-user.target

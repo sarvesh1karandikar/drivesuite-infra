@@ -1,0 +1,25 @@
+# SearXNG settings for DriveSuite (local use)
+use_default_settings: true
+
+general:
+  instance_name: "DriveSuite"
+  debug: false
+  privacypolicy_url: false
+  contact_url: false
+  enable_metrics: false
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  default_lang: ""
+  formats:
+    - html
+    - json
+
+server:
+  port: 8080
+  bind_address: "0.0.0.0"
+  secret_key: "drivesuite-local-only-secret-change-in-prod"
+  limiter: false
+  image_proxy: false
+  method: "GET"
