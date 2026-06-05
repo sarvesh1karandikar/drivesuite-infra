@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "sonarr":      { "url": "http://localhost:48001", "transport": "sse" },
+    "radarr":      { "url": "http://localhost:48002", "transport": "sse" },
+    "prowlarr":    { "url": "http://localhost:48003", "transport": "sse" },
+    "jellyfin":    { "url": "http://localhost:48004", "transport": "sse" },
+    "qbittorrent": { "url": "http://localhost:48005", "transport": "sse" }
+  }
+}
